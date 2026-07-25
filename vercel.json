@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/rescue.html", "destination": "/rescue.html" },
+    { "source": "/card.html", "destination": "/card.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
